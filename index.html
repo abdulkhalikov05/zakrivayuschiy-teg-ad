@@ -4,6 +4,9 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Закрывающий тег</title>
+    <link rel="icon" href="./images/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="./images/favicon.ico" sizes="any" />
+    <link rel="apple-touch-icon" href="./images/apple-icon.png" />
     <link rel="stylesheet" href="./fonts/fonts.css" />
     <link rel="stylesheet" href="./styles/variables.css" />
     <link rel="stylesheet" href="./styles/globals.css" />
@@ -11,8 +14,354 @@
     <link rel="stylesheet" href="./styles/animations.css" />
   </head>
   <body class="page">
-    <header class="header"></header>
-    <main></main>
+    <svg xmlns="http://www.w3.org/2000/svg" style="display: none">
+      <symbol id="floppy" viewBox="0 0 39 39" fill="currentColor">
+        <rect x="0.5" y="0.5" width="38" height="38" fill="#fff" stroke="#000" />
+        <path
+          fill="#000"
+          d="M8 8h22.5v23H8V8ZM10 10v18.5h19V10H10ZM20 11h6.5v6.5H20V11Z"
+        />
+      </symbol>
+    </svg>
+    <header class="header content-section">
+      <span class="header__logo">&lt;/HTML&gt;</span>
+      <h1 class="header__title header-title">закрывающий тег</h1>
+    </header>
+    <main class="main">
+      <ul class="cards">
+        <li class="cards__list-item">
+          <article class="card">
+            <h2 class="card__title">Фритрек и нулевой спринт: Подготовка к работе</h2>
+            <div class="card__image-wrapper">
+              <span class="card__label">&lt;/HTML&gt;</span>
+              <img class="card__image card__image_brightness" src="./images/card-01.jpg" alt="Рабочее место с ноутбуком" loading="lazy" />
+            </div>
+            <div class="card__text">
+              <p class="card__paragraph">Первые шаги в тренажёре, знакомство с командой и ощущение, что впереди долгий, но интересный путь.</p>
+            </div>
+            <div class="card__footer">
+              <button class="card__icon-button" type="button" aria-label="Лайк">
+                <svg class="like-icon" xmlns="http://www.w3.org/2000/svg" width="39" height="36" fill="none" viewBox="0 0 39 36">
+  <g class="heart">
+    <path
+      class="core"
+      fill="transparent"
+      d="M18.84 3.277c2.655-3.083 7.725-2.911 10.064.367 1.227 1.87 1.422 4.119.587 6.134l.006.007 10.657 12.384L8.183 9.788l.006-.007a7.848 7.848 0 0 1 .587-6.134c2.339-3.278 7.409-3.45 10.064-.367Z"
+    />
+    <path
+      class="main-body"
+      fill="transparent"
+      d="M19.5 12.863c-3.58-3.945-8.774-4.15-11.38-.882-2.607 3.268-.547 8.737 4.528 13.567 2.26 2.085 3.694 3.137 5.852 4.913 2.158-1.776 3.592-2.828 5.852-4.913 5.075-4.83 7.135-10.299 4.528-13.567-2.606-3.268-7.8-3.063-11.38.882Z"
+    />
+    <path
+      class="contour"
+      fill="var(--contour-color)"
+      d="M18.84 3.277c2.655-3.083 7.725-2.911 10.064.367 1.227 1.87 1.422 4.119.587 6.134l.006.007-10.657 12.384L8.183 9.788l.006-.007a7.848 7.848 0 0 1 .587-6.134c2.339-3.278 7.409-3.45 10.064-.367l9.316 11.471 9.316-11.471c2.655-3.083 7.725-2.911 10.064.367a7.85 7.85 0 0 1 .587 6.134l-.006.007-10.657 12.384-10.657-12.384.006-.007a7.848 7.848 0 0 1-.587-6.134C26.225.194 21.155.366 18.5 3.449l.34-.172Z"
+    />
+  </g>
+  <path class="sparks" fill="var(--animation-fill-color)" d="M9 28h2v2H9v-2Zm11-9v5h2v-5h-2Zm-4 4v2h2v-2h-2Zm-7 7v3h2v-3h-2Zm12-14v2h3v-2h-3ZM22 5V3h2v2h-2Zm14 8h-2v2h2V13ZM22 31v2h2v-2h-2ZM30 5V3h2v2h-2Z"/>
+</svg>
+              </button>
+              <button class="card__like-button button" type="button">
+                <span class="button__text">Like</span>
+              </button>
+            </div>
+          </article>
+        </li>
+        <li class="cards__list-item">
+          <article class="card">
+            <h2 class="card__title">1 спринт: Я — чистый лист</h2>
+            <div class="card__image-wrapper">
+              <span class="card__label">старт</span>
+              <img class="card__image card__image_contrast" src="./images/card-02.jpg" alt="Блокнот с заметками" loading="lazy" />
+            </div>
+            <div class="card__text">
+              <p class="card__paragraph">Поначалу всё казалось абстрактным: теги, свойства, селекторы. Но постепенно из хаоса начала складываться картинка.</p>
+            </div>
+            <div class="card__footer">
+              <button class="card__icon-button" type="button" aria-label="Лайк">
+                <svg class="like-icon" xmlns="http://www.w3.org/2000/svg" width="39" height="36" fill="none" viewBox="0 0 39 36">
+  <g class="heart">
+    <path
+      class="core"
+      fill="transparent"
+      d="M18.84 3.277c2.655-3.083 7.725-2.911 10.064.367 1.227 1.87 1.422 4.119.587 6.134l.006.007 10.657 12.384L8.183 9.788l.006-.007a7.848 7.848 0 0 1 .587-6.134c2.339-3.278 7.409-3.45 10.064-.367Z"
+    />
+    <path
+      class="main-body"
+      fill="transparent"
+      d="M19.5 12.863c-3.58-3.945-8.774-4.15-11.38-.882-2.607 3.268-.547 8.737 4.528 13.567 2.26 2.085 3.694 3.137 5.852 4.913 2.158-1.776 3.592-2.828 5.852-4.913 5.075-4.83 7.135-10.299 4.528-13.567-2.606-3.268-7.8-3.063-11.38.882Z"
+    />
+    <path
+      class="contour"
+      fill="var(--contour-color)"
+      d="M18.84 3.277c2.655-3.083 7.725-2.911 10.064.367 1.227 1.87 1.422 4.119.587 6.134l.006.007-10.657 12.384L8.183 9.788l.006-.007a7.848 7.848 0 0 1 .587-6.134c2.339-3.278 7.409-3.45 10.064-.367l9.316 11.471 9.316-11.471c2.655-3.083 7.725-2.911 10.064.367a7.85 7.85 0 0 1 .587 6.134l-.006.007-10.657 12.384-10.657-12.384.006-.007a7.848 7.848 0 0 1-.587-6.134C26.225.194 21.155.366 18.5 3.449l.34-.172Z"
+    />
+  </g>
+  <path class="sparks" fill="var(--animation-fill-color)" d="M9 28h2v2H9v-2Zm11-9v5h2v-5h-2Zm-4 4v2h2v-2h-2Zm-7 7v3h2v-3h-2Zm12-14v2h3v-2h-3ZM22 5V3h2v2h-2Zm14 8h-2v2h2V13ZM22 31v2h2v-2h-2ZM30 5V3h2v2h-2Z"/>
+</svg>
+              </button>
+              <button class="card__like-button button" type="button">
+                <span class="button__text">Like</span>
+              </button>
+            </div>
+          </article>
+        </li>
+        <li class="cards__list-item">
+          <article class="card">
+            <h2 class="card__title">1 спринт: А если не получится?</h2>
+            <div class="card__image-wrapper">
+              <span class="card__label">тревога</span>
+              <img class="card__image card__image_saturate" src="./images/card-03.jpg" alt="Человек смотрит в окно" loading="lazy" />
+            </div>
+            <div class="card__text">
+              <p class="card__paragraph">Были вечера, когда проверка снова возвращала с пометкой «почти». Важно было разобрать каждую подсказку.</p>
+            </div>
+            <div class="card__footer">
+              <button class="card__icon-button" type="button" aria-label="Лайк">
+                <svg class="like-icon" xmlns="http://www.w3.org/2000/svg" width="39" height="36" fill="none" viewBox="0 0 39 36">
+  <g class="heart">
+    <path
+      class="core"
+      fill="transparent"
+      d="M18.84 3.277c2.655-3.083 7.725-2.911 10.064.367 1.227 1.87 1.422 4.119.587 6.134l.006.007 10.657 12.384L8.183 9.788l.006-.007a7.848 7.848 0 0 1 .587-6.134c2.339-3.278 7.409-3.45 10.064-.367Z"
+    />
+    <path
+      class="main-body"
+      fill="transparent"
+      d="M19.5 12.863c-3.58-3.945-8.774-4.15-11.38-.882-2.607 3.268-.547 8.737 4.528 13.567 2.26 2.085 3.694 3.137 5.852 4.913 2.158-1.776 3.592-2.828 5.852-4.913 5.075-4.83 7.135-10.299 4.528-13.567-2.606-3.268-7.8-3.063-11.38.882Z"
+    />
+    <path
+      class="contour"
+      fill="var(--contour-color)"
+      d="M18.84 3.277c2.655-3.083 7.725-2.911 10.064.367 1.227 1.87 1.422 4.119.587 6.134l.006.007-10.657 12.384L8.183 9.788l.006-.007a7.848 7.848 0 0 1 .587-6.134c2.339-3.278 7.409-3.45 10.064-.367l9.316 11.471 9.316-11.471c2.655-3.083 7.725-2.911 10.064.367a7.85 7.85 0 0 1 .587 6.134l-.006.007-10.657 12.384-10.657-12.384.006-.007a7.848 7.848 0 0 1-.587-6.134C26.225.194 21.155.366 18.5 3.449l.34-.172Z"
+    />
+  </g>
+  <path class="sparks" fill="var(--animation-fill-color)" d="M9 28h2v2H9v-2Zm11-9v5h2v-5h-2Zm-4 4v2h2v-2h-2Zm-7 7v3h2v-3h-2Zm12-14v2h3v-2h-3ZM22 5V3h2v2h-2Zm14 8h-2v2h2V13ZM22 31v2h2v-2h-2ZM30 5V3h2v2h-2Z"/>
+</svg>
+              </button>
+              <button class="card__like-button button" type="button">
+                <span class="button__text">Like</span>
+              </button>
+            </div>
+          </article>
+        </li>
+        <li class="cards__list-item">
+          <article class="card">
+            <h2 class="card__title">2 спринт: Погнали!</h2>
+            <div class="card__image-wrapper">
+              <span class="card__label">ритм</span>
+              <img class="card__image card__image_sepia" src="./images/card-04.jpg" alt="Дорога вперёд" loading="lazy" />
+            </div>
+            <div class="card__text">
+              <p class="card__paragraph">Появился темп: больше практики, меньше страха ошибки. Задачи решались дольше, чем хотелось.</p>
+            </div>
+            <div class="card__footer">
+              <button class="card__icon-button" type="button" aria-label="Лайк">
+                <svg class="like-icon" xmlns="http://www.w3.org/2000/svg" width="39" height="36" fill="none" viewBox="0 0 39 36">
+  <g class="heart">
+    <path
+      class="core"
+      fill="transparent"
+      d="M18.84 3.277c2.655-3.083 7.725-2.911 10.064.367 1.227 1.87 1.422 4.119.587 6.134l.006.007 10.657 12.384L8.183 9.788l.006-.007a7.848 7.848 0 0 1 .587-6.134c2.339-3.278 7.409-3.45 10.064-.367Z"
+    />
+    <path
+      class="main-body"
+      fill="transparent"
+      d="M19.5 12.863c-3.58-3.945-8.774-4.15-11.38-.882-2.607 3.268-.547 8.737 4.528 13.567 2.26 2.085 3.694 3.137 5.852 4.913 2.158-1.776 3.592-2.828 5.852-4.913 5.075-4.83 7.135-10.299 4.528-13.567-2.606-3.268-7.8-3.063-11.38.882Z"
+    />
+    <path
+      class="contour"
+      fill="var(--contour-color)"
+      d="M18.84 3.277c2.655-3.083 7.725-2.911 10.064.367 1.227 1.87 1.422 4.119.587 6.134l.006.007-10.657 12.384L8.183 9.788l.006-.007a7.848 7.848 0 0 1 .587-6.134c2.339-3.278 7.409-3.45 10.064-.367l9.316 11.471 9.316-11.471c2.655-3.083 7.725-2.911 10.064.367a7.85 7.85 0 0 1 .587 6.134l-.006.007-10.657 12.384-10.657-12.384.006-.007a7.848 7.848 0 0 1-.587-6.134C26.225.194 21.155.366 18.5 3.449l.34-.172Z"
+    />
+  </g>
+  <path class="sparks" fill="var(--animation-fill-color)" d="M9 28h2v2H9v-2Zm11-9v5h2v-5h-2Zm-4 4v2h2v-2h-2Zm-7 7v3h2v-3h-2Zm12-14v2h3v-2h-3ZM22 5V3h2v2h-2Zm14 8h-2v2h2V13ZM22 31v2h2v-2h-2ZM30 5V3h2v2h-2Z"/>
+</svg>
+              </button>
+              <button class="card__like-button button" type="button">
+                <span class="button__text">Like</span>
+              </button>
+            </div>
+          </article>
+        </li>
+        <li class="cards__list-item">
+          <article class="card">
+            <h2 class="card__title">3 спринт: Обрывы на линии фронта</h2>
+            <div class="card__image-wrapper">
+              <span class="card__label">упрямство</span>
+              <img class="card__image card__image_hue" src="./images/card-05.jpg" alt="Работа за компьютером" loading="lazy" />
+            </div>
+            <div class="card__text">
+              <p class="card__paragraph">Сложные темы шли волнами, но повторение и практика помогали замечать закономерности.</p>
+            </div>
+            <div class="card__footer">
+              <button class="card__icon-button" type="button" aria-label="Лайк">
+                <svg class="like-icon" xmlns="http://www.w3.org/2000/svg" width="39" height="36" fill="none" viewBox="0 0 39 36">
+  <g class="heart">
+    <path
+      class="core"
+      fill="transparent"
+      d="M18.84 3.277c2.655-3.083 7.725-2.911 10.064.367 1.227 1.87 1.422 4.119.587 6.134l.006.007 10.657 12.384L8.183 9.788l.006-.007a7.848 7.848 0 0 1 .587-6.134c2.339-3.278 7.409-3.45 10.064-.367Z"
+    />
+    <path
+      class="main-body"
+      fill="transparent"
+      d="M19.5 12.863c-3.58-3.945-8.774-4.15-11.38-.882-2.607 3.268-.547 8.737 4.528 13.567 2.26 2.085 3.694 3.137 5.852 4.913 2.158-1.776 3.592-2.828 5.852-4.913 5.075-4.83 7.135-10.299 4.528-13.567-2.606-3.268-7.8-3.063-11.38.882Z"
+    />
+    <path
+      class="contour"
+      fill="var(--contour-color)"
+      d="M18.84 3.277c2.655-3.083 7.725-2.911 10.064.367 1.227 1.87 1.422 4.119.587 6.134l.006.007-10.657 12.384L8.183 9.788l.006-.007a7.848 7.848 0 0 1 .587-6.134c2.339-3.278 7.409-3.45 10.064-.367l9.316 11.471 9.316-11.471c2.655-3.083 7.725-2.911 10.064.367a7.85 7.85 0 0 1 .587 6.134l-.006.007-10.657 12.384-10.657-12.384.006-.007a7.848 7.848 0 0 1-.587-6.134C26.225.194 21.155.366 18.5 3.449l.34-.172Z"
+    />
+  </g>
+  <path class="sparks" fill="var(--animation-fill-color)" d="M9 28h2v2H9v-2Zm11-9v5h2v-5h-2Zm-4 4v2h2v-2h-2Zm-7 7v3h2v-3h-2Zm12-14v2h3v-2h-3ZM22 5V3h2v2h-2Zm14 8h-2v2h2V13ZM22 31v2h2v-2h-2ZM30 5V3h2v2h-2Z"/>
+</svg>
+              </button>
+              <button class="card__like-button button" type="button">
+                <span class="button__text">Like</span>
+              </button>
+            </div>
+          </article>
+        </li>
+        <li class="cards__list-item">
+          <article class="card">
+            <h2 class="card__title">3 спринт: CSS: туда и обратно</h2>
+            <div class="card__image-wrapper">
+              <span class="card__label">рост</span>
+              <img class="card__image card__image_invert" src="./images/card-06.jpg" alt="Экран с кодом" loading="lazy" />
+            </div>
+            <div class="card__text">
+              <p class="card__paragraph">Flex, Grid, позиционирование — каждая тема добавляла инструменты.</p>
+            </div>
+            <div class="card__footer">
+              <button class="card__icon-button" type="button" aria-label="Лайк">
+                <svg class="like-icon" xmlns="http://www.w3.org/2000/svg" width="39" height="36" fill="none" viewBox="0 0 39 36">
+  <g class="heart">
+    <path
+      class="core"
+      fill="transparent"
+      d="M18.84 3.277c2.655-3.083 7.725-2.911 10.064.367 1.227 1.87 1.422 4.119.587 6.134l.006.007 10.657 12.384L8.183 9.788l.006-.007a7.848 7.848 0 0 1 .587-6.134c2.339-3.278 7.409-3.45 10.064-.367Z"
+    />
+    <path
+      class="main-body"
+      fill="transparent"
+      d="M19.5 12.863c-3.58-3.945-8.774-4.15-11.38-.882-2.607 3.268-.547 8.737 4.528 13.567 2.26 2.085 3.694 3.137 5.852 4.913 2.158-1.776 3.592-2.828 5.852-4.913 5.075-4.83 7.135-10.299 4.528-13.567-2.606-3.268-7.8-3.063-11.38.882Z"
+    />
+    <path
+      class="contour"
+      fill="var(--contour-color)"
+      d="M18.84 3.277c2.655-3.083 7.725-2.911 10.064.367 1.227 1.87 1.422 4.119.587 6.134l.006.007-10.657 12.384L8.183 9.788l.006-.007a7.848 7.848 0 0 1 .587-6.134c2.339-3.278 7.409-3.45 10.064-.367l9.316 11.471 9.316-11.471c2.655-3.083 7.725-2.911 10.064.367a7.85 7.85 0 0 1 .587 6.134l-.006.007-10.657 12.384-10.657-12.384.006-.007a7.848 7.848 0 0 1-.587-6.134C26.225.194 21.155.366 18.5 3.449l.34-.172Z"
+    />
+  </g>
+  <path class="sparks" fill="var(--animation-fill-color)" d="M9 28h2v2H9v-2Zm11-9v5h2v-5h-2Zm-4 4v2h2v-2h-2Zm-7 7v3h2v-3h-2Zm12-14v2h3v-2h-3ZM22 5V3h2v2h-2Zm14 8h-2v2h2V13ZM22 31v2h2v-2h-2ZM30 5V3h2v2h-2Z"/>
+</svg>
+              </button>
+              <button class="card__like-button button" type="button">
+                <span class="button__text">Like</span>
+              </button>
+            </div>
+          </article>
+        </li>
+        <li class="cards__list-item">
+          <article class="card">
+            <h2 class="card__title">4 спринт: Тотальное флексирование</h2>
+            <div class="card__image-wrapper">
+              <span class="card__label">гибкость</span>
+              <img class="card__image card__image_multi" src="./images/card-07.jpg" alt="Команда и ноутбуки" loading="lazy" />
+            </div>
+            <div class="card__text">
+              <p class="card__paragraph">Вёрстка — про систему, а не про набор трюков. Можно перестраивать блоки, не ломая смысл страницы.</p>
+            </div>
+            <div class="card__footer">
+              <button class="card__icon-button" type="button" aria-label="Лайк">
+                <svg class="like-icon" xmlns="http://www.w3.org/2000/svg" width="39" height="36" fill="none" viewBox="0 0 39 36">
+  <g class="heart">
+    <path
+      class="core"
+      fill="transparent"
+      d="M18.84 3.277c2.655-3.083 7.725-2.911 10.064.367 1.227 1.87 1.422 4.119.587 6.134l.006.007 10.657 12.384L8.183 9.788l.006-.007a7.848 7.848 0 0 1 .587-6.134c2.339-3.278 7.409-3.45 10.064-.367Z"
+    />
+    <path
+      class="main-body"
+      fill="transparent"
+      d="M19.5 12.863c-3.58-3.945-8.774-4.15-11.38-.882-2.607 3.268-.547 8.737 4.528 13.567 2.26 2.085 3.694 3.137 5.852 4.913 2.158-1.776 3.592-2.828 5.852-4.913 5.075-4.83 7.135-10.299 4.528-13.567-2.606-3.268-7.8-3.063-11.38.882Z"
+    />
+    <path
+      class="contour"
+      fill="var(--contour-color)"
+      d="M18.84 3.277c2.655-3.083 7.725-2.911 10.064.367 1.227 1.87 1.422 4.119.587 6.134l.006.007-10.657 12.384L8.183 9.788l.006-.007a7.848 7.848 0 0 1 .587-6.134c2.339-3.278 7.409-3.45 10.064-.367l9.316 11.471 9.316-11.471c2.655-3.083 7.725-2.911 10.064.367a7.85 7.85 0 0 1 .587 6.134l-.006.007-10.657 12.384-10.657-12.384.006-.007a7.848 7.848 0 0 1-.587-6.134C26.225.194 21.155.366 18.5 3.449l.34-.172Z"
+    />
+  </g>
+  <path class="sparks" fill="var(--animation-fill-color)" d="M9 28h2v2H9v-2Zm11-9v5h2v-5h-2Zm-4 4v2h2v-2h-2Zm-7 7v3h2v-3h-2Zm12-14v2h3v-2h-3ZM22 5V3h2v2h-2Zm14 8h-2v2h2V13ZM22 31v2h2v-2h-2ZM30 5V3h2v2h-2Z"/>
+</svg>
+              </button>
+              <button class="card__like-button button" type="button">
+                <span class="button__text">Like</span>
+              </button>
+            </div>
+          </article>
+        </li>
+        <li class="cards__list-item">
+          <article class="card">
+            <h2 class="card__title">5 спринт: Анимации и шрифты</h2>
+            <div class="card__image-wrapper">
+              <span class="card__label">финиш</span>
+              <img class="card__image card__image_grayscale" src="./images/card-08.jpg" alt="Книга и чашка кофе" loading="lazy" />
+            </div>
+            <div class="card__text">
+              <p class="card__paragraph">SVG, переходы, вариативные шрифты — всё сошлось в этот проект.</p>
+            </div>
+            <div class="card__footer">
+              <button class="card__icon-button" type="button" aria-label="Лайк">
+                <svg class="like-icon" xmlns="http://www.w3.org/2000/svg" width="39" height="36" fill="none" viewBox="0 0 39 36">
+  <g class="heart">
+    <path
+      class="core"
+      fill="transparent"
+      d="M18.84 3.277c2.655-3.083 7.725-2.911 10.064.367 1.227 1.87 1.422 4.119.587 6.134l.006.007 10.657 12.384L8.183 9.788l.006-.007a7.848 7.848 0 0 1 .587-6.134c2.339-3.278 7.409-3.45 10.064-.367Z"
+    />
+    <path
+      class="main-body"
+      fill="transparent"
+      d="M19.5 12.863c-3.58-3.945-8.774-4.15-11.38-.882-2.607 3.268-.547 8.737 4.528 13.567 2.26 2.085 3.694 3.137 5.852 4.913 2.158-1.776 3.592-2.828 5.852-4.913 5.075-4.83 7.135-10.299 4.528-13.567-2.606-3.268-7.8-3.063-11.38.882Z"
+    />
+    <path
+      class="contour"
+      fill="var(--contour-color)"
+      d="M18.84 3.277c2.655-3.083 7.725-2.911 10.064.367 1.227 1.87 1.422 4.119.587 6.134l.006.007-10.657 12.384L8.183 9.788l.006-.007a7.848 7.848 0 0 1 .587-6.134c2.339-3.278 7.409-3.45 10.064-.367l9.316 11.471 9.316-11.471c2.655-3.083 7.725-2.911 10.064.367a7.85 7.85 0 0 1 .587 6.134l-.006.007-10.657 12.384-10.657-12.384.006-.007a7.848 7.848 0 0 1-.587-6.134C26.225.194 21.155.366 18.5 3.449l.34-.172Z"
+    />
+  </g>
+  <path class="sparks" fill="var(--animation-fill-color)" d="M9 28h2v2H9v-2Zm11-9v5h2v-5h-2Zm-4 4v2h2v-2h-2Zm-7 7v3h2v-3h-2Zm12-14v2h3v-2h-3ZM22 5V3h2v2h-2Zm14 8h-2v2h2V13ZM22 31v2h2v-2h-2ZM30 5V3h2v2h-2Z"/>
+</svg>
+              </button>
+              <button class="card__like-button button" type="button">
+                <span class="button__text">Like</span>
+              </button>
+            </div>
+          </article>
+        </li>
+      </ul>
+    </main>
+    <footer class="footer content-section">
+      <button class="footer__button button" type="button" onclick="document.getElementById('save-dialog').showModal()">
+        <svg class="footer__button-icon" viewBox="0 0 39 39" aria-hidden="true">
+          <use href="#floppy"></use>
+        </svg>
+        <span class="button__text">Сохранить на память</span>
+      </button>
+    </footer>
+    <dialog class="save-dialog" id="save-dialog">
+      <h2 class="save-dialog__title">вставьте<br />дискету, чтобы продолжить</h2>
+      <form class="save-dialog__container" method="dialog">
+        <svg class="save-dialog__icon" viewBox="0 0 39 39" aria-hidden="true">
+          <use href="#floppy"></use>
+        </svg>
+        <button class="save-dialog__button button" type="submit" value="ok">
+          <span class="button__text">ОК</span>
+        </button>
+      </form>
+    </dialog>
     <script src="./scripts/like.js"></script>
   </body>
 </html>

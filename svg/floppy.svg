@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 39 39">
+  <symbol id="floppy" viewBox="0 0 39 39">
+    <rect x="0.5" y="0.5" width="38" height="38" fill="#fff" stroke="#000" />
+    <path
+      fill="#000"
+      d="M8 8h22.5v23H8V8ZM10 10v18.5h19V10H10ZM20 11h6.5v6.5H20V11Z"
+    />
+  </symbol>
+</svg>
